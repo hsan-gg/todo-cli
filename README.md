@@ -15,6 +15,3 @@ A minimal to-do list for the terminal, written in bash.
 
 ## Test
     ./test.sh
-
-## License
-MIT
